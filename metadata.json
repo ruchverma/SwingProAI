@@ -1,0 +1,7 @@
+{
+  "name": "SwingPro AI",
+  "description": "AI-powered golf swing analysis and comparison with professional golfers using Gemini and Veo.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
